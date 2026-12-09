@@ -1,9 +1,9 @@
 cask "atmos" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2026.11.20,2026.11.20"
-  sha256 arm:   "e4da4ae81be8bbed2c13c2a67540e7b0a92a4d21bdb249bc53e78b063aaa0aea",
-         intel: "f9f5f55116d8ed401734d0ad901821a4c738ce8c4d61c7decc6494e0937e2b69"
+  version "2026.12.9,2026.12.9"
+  sha256 arm:   "836c9ca10c204e340aaf8d550b3f1c7aaa1835618470a7adc1bac80ae2fa0284",
+         intel: "59bc581e6b3f31f1c57cb6de8cbf0be07266a06d87d4f67c4738f2077573d470"
 
   url "https://github.com/AruNi-01/atmos/releases/download/desktop-electron-#{version.csv.first}/Atmos_#{version.csv.second}_#{arch}.dmg",
       verified: "github.com/AruNi-01/atmos/"
